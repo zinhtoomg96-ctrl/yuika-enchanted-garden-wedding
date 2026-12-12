@@ -87,7 +87,7 @@ export const weddingConfig = {
     invitation: `${ASSET_ROOT}/invitation.png`,
     venue: `${ASSET_ROOT}/venue.png`,
     countdown: `${ASSET_ROOT}/time.png`,
-    rsvp: `${ASSET_ROOT}/opening.png`,
+    rsvp: `${ASSET_ROOT}/invitation.png`,
   },
 
   /** Dead-center left % for each countdown frame (DD / HH / MM / SS). */
