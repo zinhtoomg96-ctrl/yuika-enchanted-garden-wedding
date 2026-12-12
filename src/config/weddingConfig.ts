@@ -93,8 +93,8 @@ export const weddingConfig = {
   /** Dead-center left % for each countdown frame (DD / HH / MM / SS). */
   countdownCenters: ["22.2%", "40.7%", "59.3%", "77.8%"] as const,
 
-  /** Vertical center of the gold hanging frames (below icons, above bottom border). */
-  countdownTop: "47.5%",
+  /** Vertical midline of the blank area inside each gold arch (below icons). */
+  countdownTop: "41.5%",
 
   showPhotoGallery: true,
   photoGalleryFrames: [

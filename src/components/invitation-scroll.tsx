@@ -540,7 +540,11 @@ export function InvitationScroll({
               sizes="450px"
             />
             <motion.dl
-              className="pointer-events-none absolute inset-0 z-10"
+              className="pointer-events-none absolute right-0 left-0 z-10 m-0"
+              style={{
+                top: COUNTDOWN_TOP,
+                transform: "translateY(-50%)",
+              }}
               initial={reduce ? false : "hidden"}
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
@@ -552,12 +556,12 @@ export function InvitationScroll({
                   className="absolute leading-none"
                   style={{
                     left: COUNTDOWN_LEFTS[index],
-                    top: COUNTDOWN_TOP,
+                    top: "50%",
                     transform: "translate(-50%, -50%)",
                   }}
                 >
                   <motion.dd
-                    className={`countdown-figure m-0 flex items-center justify-center bg-transparent font-serif font-semibold text-[6.2cqw] leading-none text-[#5c4a32] tabular-nums ${reduce ? "" : "countdown-breathe"}`}
+                    className={`countdown-figure m-0 bg-transparent text-base font-medium tracking-wide text-[#5c4a32] tabular-nums sm:text-lg ${reduce ? "" : "countdown-breathe"}`}
                     variants={{
                       hidden: reduce ? { opacity: 1 } : { opacity: 0 },
                       visible: {
