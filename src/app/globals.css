@@ -124,6 +124,19 @@ body::before {
   animation: gold-script-shimmer 3.2s linear infinite;
 }
 
+.mute-button {
+  display: grid;
+  height: 2.5rem;
+  width: 2.5rem;
+  flex: none;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(197, 160, 89, 0.95);
+  background: rgba(253, 250, 245, 0.92);
+  color: #5c4a32;
+  box-shadow: 0 10px 24px rgba(92, 74, 50, 0.1);
+}
+
 .countdown-figure {
   margin: 0;
   padding: 0;

@@ -69,6 +69,8 @@ export const copy = {
     arrivalNote: "We kindly request your arrival by 5:30 PM\nfor the wedding celebration",
     thanks: "Your reply has been sealed in our enchanted garden.",
     thanksLead: `${weddingConfig.couple.display.en} will be so glad to know.`,
+    mute: "Mute music",
+    unmute: "Unmute music",
     tapToOpen: weddingConfig.opening.tapLabel,
   },
   my: {
@@ -124,6 +126,8 @@ export const copy = {
     arrivalNote: "မင်္ဂလာပွဲသို့ ညနေ ၅:၃၀ အရောက် တက်ရောက်ပေးပါရန်\nလေးစားစွာဖြင့် မေတ္တာရပ်ခံအပ်ပါတယ် ခင်ဗျာ/ရှင်",
     thanks: "သင့်အကြောင်းပြန်စာကို ကျွန်ုပ်တို့၏ ဥယျာဉ်ဇာတ်လမ်းထဲတွင် သိမ်းဆည်းပြီးပါပြီ။",
     thanksLead: `${weddingConfig.couple.display.my} ဝမ်းသာကြပါလိမ့်မည်။`,
+    mute: "တေးကို ပိတ်ရန်",
+    unmute: "တေးကို ဖွင့်ရန်",
     tapToOpen: "Tap to Open",
   },
   ja: {
@@ -179,6 +183,8 @@ export const copy = {
     arrivalNote: "当日は午後5時30分までにお越しくださいますよう\n心よりお願い申し上げます",
     thanks: "ご返事をエンチャンテッドガーデンに記しました。",
     thanksLead: `${weddingConfig.couple.display.ja} が喜んでおります。`,
+    mute: "音楽を消す",
+    unmute: "音楽を鳴らす",
     tapToOpen: "Tap to Open",
   },
 } as const;
